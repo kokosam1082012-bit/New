@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midnight Lock</string>
+    <string name="setup_title">Create your PIN</string>
+    <string name="setup_confirm">Confirm your PIN</string>
+    <string name="pin_mismatch">PINs did not match. Try again.</string>
+    <string name="enter_pin">Enter your PIN</string>
+    <string name="wrong_pin">Wrong PIN</string>
+    <string name="too_many">Too many attempts. Try again in %1$d s</string>
+    <string name="fingerprint">Fingerprint</string>
+    <string name="unlock_title">Unlock</string>
+    <string name="use_pin">Use PIN</string>
+    <string name="locked_app">%1$s is locked</string>
+    <string name="protection">App protection</string>
+    <string name="protection_desc">Ask for your PIN when a locked app opens</string>
+    <string name="perms_title">Permissions needed</string>
+    <string name="perm_usage">Usage access</string>
+    <string name="perm_usage_desc">Lets Midnight Lock detect which app is open</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_overlay_desc">Lets the lock screen appear on top of locked apps</string>
+    <string name="grant">Grant</string>
+    <string name="perm_missing">Grant the required permissions first</string>
+    <string name="biometric">Unlock with fingerprint</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="search_apps">Search apps</string>
+    <string name="battery_title">Keep it running</string>
+    <string name="battery_desc">On some phones, turn off battery optimization for this app so protection is not stopped.</string>
+    <string name="battery_btn">Open battery settings</string>
+    <string name="notif_text">Protecting your apps</string>
+    <string name="apps_title">Choose apps to lock</string>
+    <string name="no_apps">No apps found</string>
+</resources>

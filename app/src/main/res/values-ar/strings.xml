@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قفل ميدنايت</string>
+    <string name="setup_title">أنشئ رمز PIN</string>
+    <string name="setup_confirm">أكّد رمز PIN</string>
+    <string name="pin_mismatch">الرمزان غير متطابقين. حاول مرة أخرى.</string>
+    <string name="enter_pin">أدخل رمز PIN</string>
+    <string name="wrong_pin">رمز خاطئ</string>
+    <string name="too_many">محاولات كثيرة. حاول بعد %1$d ثانية</string>
+    <string name="fingerprint">البصمة</string>
+    <string name="unlock_title">فتح القفل</string>
+    <string name="use_pin">استخدم PIN</string>
+    <string name="locked_app">%1$s مقفول</string>
+    <string name="protection">حماية التطبيقات</string>
+    <string name="protection_desc">اطلب رمز PIN عند فتح تطبيق مقفول</string>
+    <string name="perms_title">صلاحيات مطلوبة</string>
+    <string name="perm_usage">الوصول إلى بيانات الاستخدام</string>
+    <string name="perm_usage_desc">تسمح للتطبيق بمعرفة التطبيق المفتوح حاليًا</string>
+    <string name="perm_overlay">العرض فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_desc">تسمح بظهور شاشة القفل فوق التطبيقات المقفولة</string>
+    <string name="grant">منح</string>
+    <string name="perm_missing">امنح الصلاحيات المطلوبة أولًا</string>
+    <string name="biometric">الفتح بالبصمة</string>
+    <string name="change_pin">تغيير رمز PIN</string>
+    <string name="search_apps">ابحث عن تطبيق</string>
+    <string name="battery_title">ابقِه شغالًا</string>
+    <string name="battery_desc">في بعض الهواتف، أوقف توفير البطارية لهذا التطبيق حتى لا تتوقف الحماية.</string>
+    <string name="battery_btn">افتح إعدادات البطارية</string>
+    <string name="notif_text">يحمي تطبيقاتك</string>
+    <string name="apps_title">اختر التطبيقات المراد قفلها</string>
+    <string name="no_apps">لا توجد تطبيقات</string>
+</resources>
